@@ -2,7 +2,7 @@ This is the information we get in motimate in the logs and this is how we get th
 
 ```ruby
 # frozen_string_literal: true
-class MotimateRequestInfo < RequestInfo
+class MotimateRequestInfo < UsefulLogs::RequestInfo
   # Public: returns the list of fields relevant for a request.
   #
   # Returns an array of symbols for the different fields.
